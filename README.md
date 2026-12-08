@@ -19,6 +19,12 @@ limitations under the License.
 
 # NVIDIA NeMo Agent Toolkit Examples
 
+> [!WARNING]
+> **End-of-Life Notice**
+>
+> NVIDIA NeMo Agent Toolkit has reached end of life. The project no longer accepts contributions or receives updates.
+> See the [Migration Guide](https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/main/docs/source/resources/migration-guide.md#nemo-agent-toolkit-deprecation) for alternatives.
+
 This repository contains community examples for the [NVIDIA NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit). Whether you're new to using the toolkit, an experienced user looking for inspiration, or hoping to share your own examples with the community, this repository will help you get started.
 
 
